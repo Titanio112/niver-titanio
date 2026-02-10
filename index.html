@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presente do Titânio/Titonho/Antônio 🎂</title>
+    <!-- Tailwind CSS (Estilo visual rápido) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Ícones (FontAwesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Fonte Inter (Fácil leitura) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a; /* Fundo bem escuro para não cansar a vista */
+            color: #e2e8f0;
+        }
+        .card {
+            transition: transform 0.2s;
+        }
+        .card:active {
+            transform: scale(0.98); /* Efeito de clique */
+        }
+        /* Animação suave para o aviso de copiado */
+        .toast {
+            visibility: hidden;
+            opacity: 0;
+            transition: opacity 0.3s, bottom 0.3s;
+        }
+        .toast.show {
+            visibility: visible;
+            opacity: 1;
+            bottom: 30px;
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center min-h-screen p-4 pb-20">
+
+    <!-- Cabeçalho -->
+    <header class="text-center mt-8 mb-8">
+        <div class="w-24 h-24 bg-gradient-to-r from-purple-500 to-blue-500 rounded-full mx-auto flex items-center justify-center mb-4 shadow-lg shadow-purple-500/20">
+            <i class="fa-solid fa-cake-candles text-4xl text-white"></i>
+        </div>
+        <h1 class="text-3xl font-bold text-white mb-2">Presentes 🎉</h1>
+        <p class="text-slate-400 text-lg max-w-md mx-auto leading-relaxed">
+            Se quiser mandar um presente, escolha a forma que for mais fácil para você. 
+            <br><span class="text-yellow-400 font-semibold">Basta tocar para copiar!</span>
+        </p>
+    </header>
+
+    <!-- Container Principal -->
+    <main class="w-full max-w-lg space-y-4">
+
+        <!-- PIX (Destaque Principal) -->
+        <div onclick="copyText('b29efc49-f138-46b4-9fb3-017f8594a7a9', 'Chave PIX')" 
+             class="card bg-slate-800 border-2 border-emerald-500/50 hover:border-emerald-400 rounded-2xl p-6 cursor-pointer relative group shadow-lg shadow-emerald-500/10">
+            <div class="flex items-center justify-between mb-2">
+                <div class="flex items-center gap-3">
+                    <i class="fa-brands fa-pix text-emerald-400 text-2xl"></i>
+                    <h2 class="text-xl font-bold text-white">PIX (Reais)</h2>
+                </div>
+                <span class="bg-emerald-500/20 text-emerald-300 text-xs px-2 py-1 rounded-full font-bold">Mais Fácil</span>
+            </div>
+            <p class="text-slate-400 text-sm font-mono break-all line-clamp-1">b29efc49-f138-46b4-9fb3-017f8594a7a9</p>
+            <div class="mt-4 w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-2 rounded-lg text-center transition-colors">
+                Copiar Chave Pix
+            </div>
+        </div>
+
+        <div class="relative flex py-5 items-center">
+            <div class="flex-grow border-t border-slate-700"></div>
+            <span class="flex-shrink-0 mx-4 text-slate-500 text-sm">Criptomoedas</span>
+            <div class="flex-grow border-t border-slate-700"></div>
+        </div>
+
+        <!-- Bitcoin Lightning -->
+        <div onclick="copyText('titanio112@bipa.app', 'Endereço Lightning')" 
+             class="card bg-slate-800 border border-slate-700 hover:border-orange-500 rounded-xl p-5 cursor-pointer">
+            <div class="flex items-center justify-between mb-3">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-bolt text-yellow-400 text-xl"></i>
+                    <h3 class="font-bold text-white">Bitcoin (Lightning)</h3>
+                </div>
+                <span class="text-xs text-slate-400 bg-slate-700 px-2 py-1 rounded">Taxa Zero</span>
+            </div>
+            <p class="text-slate-500 text-xs mb-1">Endereço tipo e-mail (Bipa):</p>
+            <code class="block bg-slate-900 p-2 rounded text-orange-300 font-mono text-sm">titanio112@bipa.app</code>
+        </div>
+
+        <!-- Solana -->
+        <div onclick="copyText('HAXH1Wo25yyS6LB8vK1V4Www8PAgKDmZyYxxiJgpwARb', 'Endereço Solana')" 
+             class="card bg-slate-800 border border-slate-700 hover:border-purple-500 rounded-xl p-5 cursor-pointer">
+            <div class="flex items-center justify-between mb-3">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-layer-group text-purple-400 text-xl"></i>
+                    <h3 class="font-bold text-white">Solana (SOL)</h3>
+                </div>
+            </div>
+            <code class="block bg-slate-900 p-2 rounded text-purple-300 font-mono text-xs break-all">HAXH1Wo25yyS6LB8vK1V4Www8PAgKDmZyYxxiJgpwARb</code>
+        </div>
+
+        <!-- EVM (ETH, Polygon, Base) -->
+        <div onclick="copyText('0x74D3fA772190394565E84F2477711D2969F81996', 'Endereço EVM')" 
+             class="card bg-slate-800 border border-slate-700 hover:border-blue-500 rounded-xl p-5 cursor-pointer">
+            <div class="flex items-center justify-between mb-3">
+                <div class="flex items-center gap-3">
+                    <i class="fa-brands fa-ethereum text-blue-400 text-xl"></i>
+                    <h3 class="font-bold text-white">Ethereum / Base / Polygon</h3>
+                </div>
+            </div>
+            <p class="text-slate-500 text-xs mb-1">Mesmo endereço para redes EVM:</p>
+            <code class="block bg-slate-900 p-2 rounded text-blue-300 font-mono text-xs break-all">0x74D3fA772190394565E84F2477711D2969F81996</code>
+        </div>
+        
+        <!-- USDT Específico (Fallback) -->
+         <div onclick="copyText('0x42c428EE69a44a5cBE965648ac7FDC9b3200Fcd8', 'Endereço USDT')" 
+             class="card bg-slate-800 border border-slate-700 hover:border-green-500 rounded-xl p-5 cursor-pointer opacity-70 hover:opacity-100">
+            <div class="flex items-center justify-between mb-1">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-dollar-sign text-green-400 text-xl"></i>
+                    <h3 class="font-bold text-white">Carteira USDT (Secundária)</h3>
+                </div>
+            </div>
+             <p class="text-xs text-slate-500 mb-2">Rede Ethereum ou Polygon</p>
+            <code class="block bg-slate-900 p-2 rounded text-green-300 font-mono text-xs break-all">0x42c428EE69a44a5cBE965648ac7FDC9b3200Fcd8</code>
+        </div>
+
+        <!-- Bitcoin On-Chain (Final) -->
+        <div onclick="copyText('bc1q4lnr485gwv37eqnve6pz02j74lcmguv8f3ne3v', 'Endereço Bitcoin')" 
+             class="card bg-slate-800 border border-slate-700 hover:border-orange-700 rounded-xl p-5 cursor-pointer opacity-60 hover:opacity-100">
+            <div class="flex items-center gap-3 mb-2">
+                <i class="fa-brands fa-bitcoin text-orange-600 text-xl"></i>
+                <h3 class="font-bold text-slate-300">Bitcoin (Lento / On-Chain)</h3>
+            </div>
+            <p class="text-slate-500 text-xs mb-1">Endereço Bipa:</p>
+            <code class="block bg-slate-900 p-2 rounded text-slate-400 font-mono text-xs break-all">bc1q4lnr485gwv37eqnve6pz02j74lcmguv8f3ne3v</code>
+        </div>
+
+    </main>
+
+    <footer class="mt-12 text-slate-600 text-sm">
+        Feito com 😎👍 para o niver do Titânio/Titonho/Antônio
+    </footer>
+
+    <!-- Notificação Flutuante (Toast) -->
+    <div id="toast" class="toast fixed bottom-10 left-1/2 transform -translate-x-1/2 bg-slate-900 border border-slate-700 text-white px-6 py-3 rounded-full shadow-2xl flex items-center gap-3 z-50">
+        <i class="fa-solid fa-circle-check text-green-500"></i>
+        <span id="toast-message" class="font-semibold">Copiado!</span>
+    </div>
+
+    <script>
+        function copyText(text, label) {
+            // Tenta usar a API moderna primeiro, mas preparada para falhar silenciosamente se bloqueada
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(() => {
+                    showToast(`${label} copiado!`);
+                }).catch(err => {
+                    // Se falhar (ex: permissão negada), usa o fallback silenciosamente
+                    fallbackCopyText(text, label);
+                });
+            } else {
+                // Se a API não existir ou contexto inseguro, usa fallback direto
+                fallbackCopyText(text, label);
+            }
+        }
+
+        function fallbackCopyText(text, label) {
+            try {
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                
+                // Garante que o textarea não seja visível e não cause scroll
+                textarea.style.position = 'fixed'; 
+                textarea.style.left = '-9999px';
+                textarea.style.top = '0';
+                textarea.setAttribute('readonly', ''); // Evita teclado no mobile
+                
+                document.body.appendChild(textarea);
+                textarea.select();
+                textarea.setSelectionRange(0, 99999); // Para mobile
+
+                const successful = document.execCommand('copy');
+                document.body.removeChild(textarea);
+
+                if (successful) {
+                    showToast(`${label} copiado!`);
+                } else {
+                    console.warn('Cópia via fallback falhou.');
+                    alert('Não foi possível copiar automaticamente. Por favor, copie manualmente.');
+                }
+            } catch (err) {
+                console.error('Erro fatal ao copiar', err);
+                alert('Erro ao copiar. Tente selecionar e copiar manualmente.');
+            }
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const msgElement = document.getElementById('toast-message');
+            
+            msgElement.innerText = message;
+            toast.classList.add('show');
+
+            // Vibração no celular (feedback tátil)
+            if (navigator.vibrate) {
+                navigator.vibrate(50);
+            }
+
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
